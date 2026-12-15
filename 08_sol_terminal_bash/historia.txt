@@ -67,3 +67,12 @@
    67  cd ..
    68  zip -r lista_bash.zip lista_bash
    69  history > historia.txt
+    1  mv historia.txt historia1.txt
+    2  unzip -q lista_bash.zip
+    3  cd lista_bash
+    4  cat dane.sh
+    5  ./dane.sh
+    6  cat dane.txt
+    7  cd ..
+    8  zip -r lista_bash.zip lista_bash
+    9  history > historia2.txt
